@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Web Academy</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+
+<body>
+    
+    <header class="header">
+        
+    <nav class="navbar">
+     <a href="#home" class="logo">Web<span>Academy</span>
+     </a>
+        
+    <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">
+          <span></span><span></span><span></span>
+          </label>
+    <ul class="nav-links">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#text">النصوص</a></li>
+        <li><a href="#media">الوسائط</a></li>
+        <li><a href="#tables">الجداول</a></li>
+        <li><a href="#lists">القوائم</a></li>
+        <li><a href="#forms">النماذج</a></li>
+        
+            </ul>
+            
+      </nav>
+      
+    </header>
+
+    <section class="hero" id="home">
+        <span>أهلاً بيك في Web Academy</span>
+        <h1>اتعلم HTML5<br><b>وابني أول صفحة ليك</b></h1>
+        <p>هنا هنتعرف على أهم عناصر HTML، وكل عنصر هتشوف شكله واستخدامه بمثال بسيط.</p>
+        <a href="#text" class="btn">يلا نبدأ</a>
+    </section>
+
+    <main class="container">
+
+        <section class="section" id="text">
+            <h2>العناوين وتنسيق النصوص</h2>
+            <p>في HTML عندنا 6 مستويات للعناوين، من H1 الأكبر لحد H6 الأصغر.</p>
+            <article class="card">
+                <h1>ده عنوان H1</h1>
+                <p>أكبر عنوان، وغالبًا بنستخدمه للعنوان الرئيسي للصفحة.</p>
+                <h2>ده عنوان H2</h2>
+                <p>أصغر من H1، ومناسب لعناوين الأقسام الرئيسية.</p>
+                <h3>ده عنوان H3</h3>
+                <p>عنوان فرعي جوه القسم.</p>
+                <h4>ده عنوان H4</h4>
+                <p>مستوى أصغر من H3.</p>
+                <h5>ده عنوان H5</h5>
+                <p>مستوى أصغر من العناوين اللي قبله.</p>
+                <h6>ده عنوان H6</h6>
+                <p>أصغر مستوى من مستويات العناوين الستة.</p>
+                <hr>
+                <h3>تنسيق الكلام</h3>
+                <p>دي فقرة عادية باستخدام P، ودي عناصر لتنسيق الكلام:</p>
+                <p><strong>Strong مهم</strong> - <b>Bold عريض</b> - <em>Emphasized مؤكد</em> - <i>Italic مائل</i> - <mark>Mark تمييز</mark> - <small>Small خط صغير</small></p>
+                <p><del>Del محذوف</del> - <ins>Ins مضاف</ins> - <u>U مسطر</u></p>
+                <pre><code>&lt;p&gt;دي فقرة بسيطة&lt;/p&gt;</code></pre>
+            </article>
+        </section>
+
+        <section class="section" id="media">
+            <h2>الصور والفيديو والصوت</h2>
+            <p>هنا هنجرب نعرض صورة وفيديو وصوت جوه صفحة الويب.</p>
+
+            <article class="card">
+                <h3>الفيديو - Video</h3>
+                <video controls>
+                    <source src="video.mp4" type="video/mp4">
+                    المتصفح بتاعك مش بيدعم تشغيل الفيديو.
+                </video>
+                <pre><code>&lt;video controls&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+                <p class="note">حط ملف اسمه video.mp4 جنب ملف HTML عشان الفيديو يشتغل.</p>
+            </article>
+
+            <article class="card">
+                <h3>الصورة - Image</h3>
+                <img class="sample-image" src="https://picsum.photos/800/350" alt="صورة عشوائية">
+                <pre><code>&lt;img src="image.jpg" alt="وصف الصورة"&gt;</code></pre>
+                <p class="note">غيّر image.jpg لرابط الصورة أو اسم ملف الصورة عندك.</p>
+            </article>
+
+            <article class="card">
+                <h3>الصوت - Audio</h3>
+                <audio controls>
+                    <source src="https://www.image2url.com/r2/default/audio/1797498807587-aaf40c41-6964-4a9c-a36c-fe9c7fd4d53d.mp3" type="audio/mpeg">
+                    المتصفح بتاعك مش بيدعم تشغيل الصوت.
+                </audio>
+                <pre><code>&lt;audio controls&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;</code></pre>
+                <p class="note">controls بتظهر أزرار التشغيل والتحكم في الصوت.</p>
+            </article>
+        </section>
+
+        <section class="section" id="tables">
+            <h2>الجداول - Tables</h2>
+            <p>الجداول بتساعدنا نرتب البيانات في صفوف وأعمدة.</p>
+            <article class="card table-box">
+                <table>
+                    <caption>درجات الطلاب</caption>
+                    <thead>
+                        <tr><th>الاسم</th><th>المادة</th><th>الدرجة</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td rowspan="2">أحمد</td><td>HTML</td><td>95</td></tr>
+                        <tr><td>CSS</td><td>90</td></tr>
+                        <tr><td>محمد</td><td>JavaScript</td><td>85</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><td colspan="2">المتوسط</td><td>90</td></tr>
+                    </tfoot>
+                </table>
+                <p class="note">rowspan بيدمج خلايا رأسي، وcolspan بيدمج خلايا أفقي.</p>
+            </article>
+        </section>
+
+        <section class="section" id="lists">
+            <h2>القوائم - Lists</h2>
+            <p>عندنا أكتر من نوع للقوائم، وكل نوع ليه استخدامه.</p>
+            <div class="grid">
+                <article class="card">
+                    <h3>Ordered List</h3>
+                    <p>قائمة مرقمة لما يكون للترتيب أهمية:</p>
+                    <ol><li>اتعلم HTML</li><li>اتعلم CSS</li><li>اتعلم JavaScript</li></ol>
+                </article>
+                <article class="card">
+                    <h3>Unordered List</h3>
+                    <p>قائمة بنقط لما الترتيب مش مهم:</p>
+                    <ul class="normal-list"><li>برمجة</li><li>تصميم ويب</li><li>تطوير مواقع</li></ul>
+                </article>
+            </div>
+            <article class="card">
+                <h3>Description List</h3>
+                <p>قائمة فيها مصطلح وبعده شرح بسيط ليه:</p>
+                <dl>
+                    <dt>HTML</dt><dd>بنبني بيها هيكل صفحة الويب.</dd>
+                    <dt>CSS</dt><dd>بنستخدمها في الألوان والتنسيق والشكل.</dd>
+                    <dt>JavaScript</dt><dd>بنضيف بيها التفاعل للموقع.</dd>
+                </dl>
+            </article>
+        </section>
+
+        <section class="section" id="forms">
+            <h2>النماذج - Forms</h2>
+            <p>النماذج بتخلّي المستخدم يدخل بياناته ويبعتها للموقع. جرّب أنواع الحقول المختلفة.</p>
+            <form action="#" method="post" enctype="multipart/form-data">
+                <fieldset>
+                    <legend>بياناتك الشخصية</legend>
+                    <div class="grid">
+                        <div><label for="name">الاسم</label><input type="text" id="name" name="name" placeholder="اكتب اسمك" minlength="3" maxlength="30" required></div>
+                        <div><label for="password">كلمة المرور</label><input type="password" id="password" name="password" required></div>
+                        <div><label for="email">البريد الإلكتروني</label><input type="email" id="email" name="email" placeholder="example@email.com" required></div>
+                        <div><label for="phone">رقم الهاتف</label><input type="tel" id="phone" name="phone"></div>
+                        <div><label for="age">السن</label><input type="number" id="age" name="age" min="18" max="60"></div>
+                        <div><label for="date">تاريخ الميلاد</label><input type="date" id="date" name="date"></div>
+                        <div><label for="time">الوقت المناسب</label><input type="time" id="time" name="time"></div>
+                        <div><label for="color">لونك المفضل</label><input type="color" id="color" name="color" value="#249bd0"></div>
+                        <div><label for="level">مستواك</label><input type="range" id="level" name="level" min="0" max="100"></div>
+                        <div><label for="file">ارفع ملف</label><input type="file" id="file" name="file"></div>
+                        <div><label for="search">بحث</label><input type="search" id="search" name="search"></div>
+                        <div><label for="website">موقعك</label><input type="url" id="website" name="website" placeholder="https://example.com"></div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>معلومات إضافية</legend>
+                    <div class="grid">
+                        <div>
+                            <label>النوع</label>
+                            <label class="choice"><input type="radio" name="gender" value="male"> ذكر</label>
+                            <label class="choice"><input type="radio" name="gender" value="female"> أنثى</label>
+                        </div>
+                        <div>
+                            <label>المهارات</label>
+                            <label class="choice"><input type="checkbox" name="skills" value="html" checked> HTML</label>
+                            <label class="choice"><input type="checkbox" name="skills" value="css"> CSS</label>
+                            <label class="choice"><input type="checkbox" name="skills" value="js"> JavaScript</label>
+                        </div>
+                        <div>
+                            <label for="course">اختار كورس</label>
+                            <select id="course" name="course">
+                                <optgroup label="Frontend"><option>HTML</option><option>CSS</option></optgroup>
+                                <optgroup label="Programming"><option>JavaScript</option><option>Python</option></optgroup>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="language">لغة البرمجة</label>
+                            <input id="language" name="language" list="languages">
+                            <datalist id="languages">
+                                <option value="Python"><option value="JavaScript"><option value="Java"><option value="C++">
+                            </datalist>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>رسالتك</legend>
+                    <label for="message">اكتب رسالتك</label>
+                    <textarea id="message" name="message" rows="4" placeholder="اكتب هنا..."></textarea>
+                    <label for="readonly">حقل للقراءة فقط</label>
+                    <input type="text" id="readonly" value="مش هتقدر تعدل الكلام ده" readonly>
+                    <label for="disabled">حقل متوقف</label>
+                    <input type="text" id="disabled" value="الحقل ده Disabled" disabled>
+                </fieldset>
+
+                <div class="buttons">
+                    <button type="submit">إرسال</button>
+                    <button type="reset" class="reset">مسح البيانات</button>
+                    <button type="button" class="other">زر عادي</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>Web Academy</h2>
+        <p>خطوة صغيرة في تعلمك، ممكن تكون بداية كبيرة.</p>
+        <a href="mailto:example@email.com">راسلنا</a>
+        <a href="tel:+201000000000">اتصل بينا</a>
+        <p>© 2026 Web Academy</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll(".nav-links a").forEach(link => {
+            link.addEventListener("click", () => {
+                document.getElementById("menu-toggle").checked = false;
+            });
+        });
+    </script>
+</body>
+</html>
