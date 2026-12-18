@@ -1,37 +1,46 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+
+*{
+  margin: 0;
+  padding: 0;
+   box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 85px;
+    scroll-padding-top: 5px;
 }
 
 body {
     font-family: 'Cairo', sans-serif;
-    background: #f5f8fc;
+   background: #f5f8fc;
     color: #263445;
     line-height: 1.8;
 }
 
+
 a {
-    text-decoration: none;
-    color: inherit;
+   text-decoration: none;
+   
+   color: inherit;
 }
 
 button, input, select, textarea {
     font: inherit;
 }
 
+
 .header, .footer {
     background: white;
-    border-bottom: 1px solid #e3eaf2;
+    border-bottom: 2px solid #77B2F5;
+    
+
+
 }
 
+/*Navbar*/
+
 .navbar {
-    max-width: 1100px;
+   max-width: 1100px;
     min-height: 70px;
     margin: auto;
     padding: 0 20px;
@@ -39,47 +48,58 @@ button, input, select, textarea {
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+    
 }
 
 .logo {
-    font-size: 23px;
+    font-size: 25px;
     font-weight: bold;
 }
 
-.logo span, .hero span, .hero b, .section h2, .card h3 {
+.logo span,
+.hero span,
+.hero b,
+.section h2,
+.card h3 {
     color: #249bd0;
 }
 
 .nav-links {
-    display: flex;
+    
+display: flex;
     gap: 20px;
     list-style: none;
+    
 }
 
 .nav-links a:hover {
     color: #249bd0;
 }
 
-#menu-toggle, .menu-icon {
+#menu-toggle,
+.menu-icon {
     display: none;
 }
 
-.menu-icon {
+ .menu-icon {
     cursor: pointer;
 }
 
 .menu-icon span {
-    display: block;
-    width: 25px;
-    height: 3px;
-    margin: 5px;
-    background: #249bd0;
+    
+   display: block;
+  width: 25px;
+   height: 3px;
+   margin: 5px;
+   background: #249bd0;
+   
 }
 
 .hero {
     padding: 75px 20px;
-    text-align: center;
-    background: linear-gradient(120deg, #e4f5ff, #f5f8fc);
+   text-align: center;
+    background: linear-gradient(120deg, #e4f5ff,
+    #f5f8fc);
 }
 
 .hero span {
@@ -92,7 +112,7 @@ button, input, select, textarea {
     margin: 12px;
 }
 
-.hero p, .section > p {
+.hero p,.section > p {
     color: #64748b;
 }
 
@@ -100,38 +120,49 @@ button, input, select, textarea {
     margin-bottom: 20px;
 }
 
-.btn, .buttons button {
-    display: inline-block;
-    background: #249bd0;
+.btn,
+.buttons button {
+    
+  display: inline-block;
+  
+  background: #249bd0;
     color: white;
+    
     border: 0;
-    padding: 9px 22px;
-    border-radius: 6px;
+   padding: 9px 22px;
+   border-radius: 6px;
     cursor: pointer;
+    
+    
 }
 
 .container {
-    max-width: 1050px;
-    margin: 40px auto;
+   max-width: 1050px;
+   margin: 40px auto;
     padding: 0 18px;
 }
 
 .section {
+    
     margin-bottom: 45px;
     scroll-margin-top: 90px;
 }
 
 .section h2 {
+    
     font-size: 25px;
 }
 
 .section > p {
+    
     margin-bottom: 15px;
 }
 
 .card, fieldset {
+    
     background: white;
     border: 1px solid #e2eaf2;
+    
     border-radius: 9px;
     padding: 20px;
     margin-bottom: 16px;
@@ -146,46 +177,65 @@ button, input, select, textarea {
 }
 
 hr {
+    
     border: 0;
     border-top: 1px solid #e5eaf0;
     margin: 15px 0;
 }
 
 mark {
-    background: #fff0a8;
+    
+    background: #FFF0A8;
     padding: 2px 5px;
 }
 
-pre {
+  pre { 
+      
     direction: ltr;
     text-align: left;
+      
     background: #f0f4f8;
     padding: 12px;
     overflow: auto;
     border-radius: 6px;
     margin-top: 12px;
+    
 }
 
-.sample-image, video {
-    width: 100%;
-    max-height: 350px;
+.sample-image, 
+video {
+    
+width: 100%; 
+   max-height: 350px;
     object-fit: cover;
     border-radius: 6px;
+    
+    
 }
+video {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    display: block;
+    margin: 10px 0;
+}
+
+
 
 audio {
     width: 100%;
 }
 
-.note {
-    color: #718096;
-    font-size: 14px;
+.note { 
+      color: #718096;
+  font-size: 14px;
 }
 
 .grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
+    gap: 12px;
+    
 }
 
 .table-box {
@@ -193,48 +243,59 @@ audio {
 }
 
 table {
-    width: 100%;
-    min-width: 400px;
-    border-collapse: collapse;
-    text-align: center;
+   width: 100%;
+   min-width: 250px;
+  border-collapse: collapse;
+   text-align: center;
+   
 }
 
 caption {
+    
     color: #249bd0;
     font-weight: bold;
     padding: 10px;
 }
 
+
 th, td {
-    border: 1px solid #e0e7ef;
+        border: 1px solid #e0e7ef;
     padding: 10px;
 }
+
 
 th, tfoot {
     background: #edf7fc;
 }
 
 .normal-list {
+    
     list-style: disc;
     padding-right: 20px;
 }
 
 ol {
+    
     padding-right: 20px;
 }
 
 dt {
+    
     color: #249bd0;
     font-weight: bold;
 }
 
 dd {
-    margin-bottom: 8px;
+ margin-bottom: 8px;
 }
 
 fieldset {
+    
     min-width: 0;
 }
+
+
+
 
 legend {
     color: #249bd0;
@@ -248,6 +309,7 @@ form label {
     font-size: 14px;
 }
 
+
 form input:not([type="radio"]):not([type="checkbox"]),
 form select, form textarea {
     width: 100%;
@@ -256,6 +318,7 @@ form select, form textarea {
     border: 1px solid #d5e0ea;
     border-radius: 5px;
     background: #fbfdff;
+    
 }
 
 form input[type="radio"], form input[type="checkbox"] {
@@ -295,10 +358,15 @@ form textarea {
 }
 
 .footer {
+    
+  background: #222222;
+    color: white;
     text-align: center;
     padding: 25px;
     border-top: 1px solid #e3eaf2;
 }
+
+
 
 .footer h2 {
     color: #249bd0;
@@ -311,29 +379,34 @@ form textarea {
 }
 
 @media (max-width: 650px) {
-    .menu-icon {
+   .menu-icon {
         display: block;
     }
 
-    .nav-links {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        gap: 0;
+.nav-links {
+    
+      display: none;
+   width: 100%;
+      flex-direction: column;
+      gap: 0;
         padding: 10px 0;
+        
     }
 
-    .nav-links a {
-        display: block;
-        padding: 8px;
-        border-top: 1px solid #edf0f4;
-    }
+  .nav-links a {
+      display: block;
+      padding: 8px;
+      border-top: 1px solid 
+     #edf0f4;
+  }
 
     #menu-toggle:checked ~ .nav-links {
+        
         display: flex;
     }
 
     .hero h1 {
+        
         font-size: 30px;
     }
 
@@ -343,10 +416,4 @@ form textarea {
 }
 
 
-video {
-    width: 100%;
-    height: 100%;
-    border-radius: 10px;
-    display: block;
-    margin: 10px 0;
-}
+
